@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  /* Dynamic Olive Palette - Elegant, sophisticated earthy tones (Primary) */
+  --color-olive-50: #f4f6f1;
+  --color-olive-100: #e7ebd9;
+  --color-olive-200: #d0d9bc;
+  --color-olive-300: #b0c098;
+  --color-olive-400: #8da471;
+  --color-olive-500: #718a51;
+  --color-olive-600: #586f3b;
+  --color-olive-700: #44562d;
+  --color-olive-800: #374625;
+  --color-olive-900: #303b21;
+  --color-olive-950: #1a2111;
+
+  /* Premium Moss / Sage Green Palette - Fresh, balanced accents (Secondary) */
+  --color-green-50: #f1f7f3;
+  --color-green-100: #deeade;
+  --color-green-200: #bfd6bf;
+  --color-green-300: #9cbca0;
+  --color-green-400: #739d78;
+  --color-green-500: #57825d;
+  --color-green-600: #426848;
+  --color-green-700: #35533a;
+  --color-green-800: #2d4431;
+  --color-green-900: #263a29;
+  --color-green-950: #132015;
+
+  /* Redefining Tailwind's default Indigo utility classes to map directly to Olive */
+  --color-indigo-50: var(--color-olive-50);
+  --color-indigo-100: var(--color-olive-100);
+  --color-indigo-200: var(--color-olive-200);
+  --color-indigo-300: var(--color-olive-300);
+  --color-indigo-400: var(--color-olive-400);
+  --color-indigo-500: var(--color-olive-500);
+  --color-indigo-600: var(--color-olive-600);
+  --color-indigo-700: var(--color-olive-700);
+  --color-indigo-800: var(--color-olive-800);
+  --color-indigo-900: var(--color-olive-900);
+  --color-indigo-950: var(--color-olive-950);
+
+  /* Redefining Tailwind's default Blue utility classes to map directly to Sage Green */
+  --color-blue-50: var(--color-green-50);
+  --color-blue-100: var(--color-green-100);
+  --color-blue-200: var(--color-green-200);
+  --color-blue-300: var(--color-green-300);
+  --color-blue-400: var(--color-green-400);
+  --color-blue-500: var(--color-green-500);
+  --color-blue-600: var(--color-green-600);
+  --color-blue-700: var(--color-green-700);
+  --color-blue-800: var(--color-green-800);
+  --color-blue-900: var(--color-green-900);
+  --color-blue-950: var(--color-green-950);
+
+  /* Redefining Tailwind's default Purple/Violet classes to harmonized Olive-Greens */
+  --color-purple-50: var(--color-olive-50);
+  --color-purple-100: var(--color-olive-100);
+  --color-purple-200: var(--color-olive-200);
+  --color-purple-300: var(--color-olive-300);
+  --color-purple-400: var(--color-olive-400);
+  --color-purple-500: var(--color-olive-500);
+  --color-purple-600: var(--color-olive-600);
+  --color-purple-700: var(--color-olive-700);
+  --color-purple-800: var(--color-olive-800);
+  --color-purple-900: var(--color-olive-900);
+  --color-purple-950: var(--color-olive-950);
+
+  --color-violet-50: var(--color-green-50);
+  --color-violet-100: var(--color-green-100);
+  --color-violet-200: var(--color-green-200);
+  --color-violet-300: var(--color-green-300);
+  --color-violet-400: var(--color-green-400);
+  --color-violet-500: var(--color-green-500);
+  --color-violet-600: var(--color-green-600);
+  --color-violet-700: var(--color-green-700);
+  --color-violet-800: var(--color-green-800);
+  --color-violet-900: var(--color-green-900);
+  --color-violet-950: var(--color-green-950);
+}

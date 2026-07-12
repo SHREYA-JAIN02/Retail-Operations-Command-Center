@@ -1,0 +1,6 @@
+{
+  "name": "Retail Sales Intelligence App",
+  "description": "A performance analysis dashboard that turns weekly retail sales spreadsheets and store reference data into KPIs, interactive charts, and Gemini AI-generated executive insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
